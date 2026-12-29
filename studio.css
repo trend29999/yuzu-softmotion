@@ -1,0 +1,39 @@
+.identity h1{font:inherit;letter-spacing:inherit}
+.loads{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px 14px}
+.loads label{font-weight:720;font-size:13px}
+.loads select{width:100%;min-width:0;border:1px solid var(--line);padding:7px 10px;font-weight:680;font-size:13px;border-radius:8px;background:white}
+.loads small{grid-column:1/-1;color:var(--muted);line-height:1.45;font-size:12px;min-height:2.9em}
+.shoot{display:grid;grid-template-columns:1.1fr 1fr;gap:6%;align-items:center;padding:clamp(24px,4vw,64px) 3%;border-top:1px solid var(--line)}
+.shoot h2{text-wrap:balance;color:var(--ink);max-width:18ch;font-size:clamp(26px,3vw,46px);letter-spacing:-.04em;line-height:1.14}
+:lang(ja) .shoot h2,:lang(zh) .shoot h2{max-width:16em;line-height:1.34;letter-spacing:0}
+.shoot p{line-height:1.7;color:var(--muted);max-width:55ch;margin:18px 0 12px;text-wrap:pretty}
+.shoot a{display:inline-flex;color:var(--blue);margin:6px 20px 4px 0}
+.shoot a:hover,footer a:hover{text-decoration:underline}
+.shoot figure{margin:0;min-width:0}
+#plot svg{width:100%;height:auto;stroke-width:1;stroke:#d9dfeb}
+#plot text{stroke:none;fill:var(--muted);font:600 13px Manrope,sans-serif}
+#plot polyline{stroke-width:2.8}
+.shoot figcaption,.plotKey,footer{color:var(--muted);font-size:13px;line-height:1.55}
+.shoot figcaption{margin:16px 0 7px}
+.plotKey,footer{display:flex;gap:8px 18px;flex-wrap:wrap}
+.plotKey span:before{display:inline-block;content:"";width:14px;height:3px;vertical-align:middle;background:var(--blue);margin-right:6px}
+.plotKey span:nth-child(2):before{background:var(--green)}
+.plotKey span:nth-child(3):before{background:#ad5a14}
+footer{padding:20px 0 34px;border-top:1px solid var(--line);justify-content:center}
+@media(max-width:760px){
+  .shoot{display:block;padding:26px 1%}
+  .shoot figure{margin:26px auto 0;max-width:485px}
+  .loads small{min-height:auto}
+}
+@media(max-width:380px){
+  header{gap:6px}
+  .identity{font-size:14px}
+  nav{gap:7px}
+  .loads{gap:6px 9px}
+}
+@media(max-width:340px){nav .visit svg{display:none}.identity{font-size:13px}}
+
+@media(max-width:550px){
+  #scale{top:53px;left:10px;font-size:10px;gap:4px;padding:4px 5px}
+  #scale .ramp{width:48px}
+}

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<base href="../">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yuzu SoftMotion 2.1 軟部組織アニメーション | 女神コレクション・水星のゆず</title>
+<meta name="description" content="3D トルソーで陸上、水中、前腕支持、適応ブレンドを比較。Goddess Collection の水星のゆずに使われる 60 Hz モデルをブラウザで試せます。">
+<link rel="canonical" href="https://trend29999.github.io/yuzu-softmotion/ja/">
+<link rel="alternate" hreflang="en" href="https://trend29999.github.io/yuzu-softmotion/">
+<link rel="alternate" hreflang="zh" href="https://trend29999.github.io/yuzu-softmotion/zh/">
+<link rel="alternate" hreflang="ja" href="https://trend29999.github.io/yuzu-softmotion/ja/">
+<link rel="alternate" hreflang="x-default" href="https://trend29999.github.io/yuzu-softmotion/">
+<meta property="og:title" content="Yuzu SoftMotion 2.1 軟部組織アニメーション | 女神コレクション・水星のゆず">
+<meta property="og:description" content="3D トルソーで陸上、水中、前腕支持、適応ブレンドを比較。Goddess Collection の水星のゆずに使われる 60 Hz モデルをブラウザで試せます。">
+<meta property="og:url" content="https://trend29999.github.io/yuzu-softmotion/ja/">
+<meta property="og:image" content="https://trend29999.github.io/yuzu-softmotion/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Yuzu SoftMotion","version":"2.1.0","description":"3D トルソーで陸上、水中、前腕支持、適応ブレンドを比較。Goddess Collection の水星のゆずに使われる 60 Hz モデルをブラウザで試せます。","url":"https://trend29999.github.io/yuzu-softmotion/ja/","codeRepository":"https://github.com/trend29999/yuzu-softmotion","programmingLanguage":["JavaScript","Python"],"inLanguage":"ja","author":{"@type":"Organization","name":"uncensorcloud","url":"https://uncensorcloud.com/"},"isPartOf":{"@type":"CreativeWork","name":"Goddess Collection","url":"https://uncensorcloud.com/ja/goddess-collection/"}}</script>
+<link rel="icon" href="icon.svg">
+<link rel="preload" as="font" href="manrope.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="studio.css">
+<script type="module" src="demo.js"></script>
+</head>
+<body>
+<header>
+  <a class="identity" href="https://github.com/trend29999/yuzu-softmotion" target="_blank" rel="noopener noreferrer">
+    <img src="icon.svg" width="35" height="35" alt=""><h1>Yuzu SoftMotion</h1><small>2.1</small>
+  </a>
+  <nav>
+    <a id="model" href="https://github.com/trend29999/yuzu-softmotion" target="_blank" rel="noopener noreferrer"><i data-icon="model"></i><span data-t="model">モデルとコード</span></a>
+    <label class="language"><i data-icon="language"></i><select id="lang" aria-label="Language / 语言 / 言語"><option value="en">EN</option><option value="zh">中文</option><option value="ja">日本語</option></select><i data-icon="chevron"></i></label>
+    <a class="visit" id="studio" href="https://uncensorcloud.com/mercury-yuzu/?lang=ja&amp;utm_source=github&amp;utm_medium=demo&amp;utm_campaign=softmotion_21#pose=run" target="_blank" rel="noopener noreferrer"><span data-t="studio">女神コレクション · 3D スタジオ</span><i data-icon="external"></i></a>
+  </nav>
+</header>
+<main>
+  <div class="lab">
+    <section class="viewer" id="viewer" aria-label="SoftMotion">
+      <div class="floor"></div>
+      <canvas id="scene" tabindex="0" aria-label="3D form"></canvas>
+      <div id="loading" role="status"><i data-icon="loader"></i><span data-t="loading">モデルを読み込み中…</span></div>
+      <div class="viewrow">
+        <div class="modes">
+          <button data-mode="0" aria-pressed="true" data-t="fabric">生地</button>
+          <button data-mode="1" aria-pressed="false" data-t="grid">グリッド</button>
+          <button data-mode="2" aria-pressed="false" data-t="heat">変位マップ</button>
+        </div>
+        <button id="network" aria-pressed="true"><span class="led"></span><span id="state">Model on</span></button>
+      </div>
+      <div id="scale" hidden><span>0</span><span class="ramp"></span><span>27+ mm</span></div>
+      <div class="viewbtns">
+        <button id="reset" data-label="center"><i data-icon="center"></i></button>
+        <button id="in" data-label="zoomIn"><i data-icon="plus"></i></button>
+        <button id="out" data-label="zoomOut"><i data-icon="minus"></i></button>
+      </div>
+      <div id="hint"><i data-icon="drag"></i><span data-t="hint">生地をドラッグ・背景で回転</span></div>
+      <div id="fps"></div>
+    </section>
+    <section class="controls">
+      <div class="title paneHead">
+        <div class="switches" id="tabs" role="group" aria-label="SoftMotion">
+          <button data-tab="movement" data-t="motion" aria-pressed="true">Motion</button>
+          <button data-tab="shaping" data-t="shape" aria-pressed="false">Shape</button>
+          <button data-tab="posing" data-t="posture" aria-pressed="false">Pose</button>
+        </div>
+        <button id="play"><i data-icon="pause"></i><span data-t="pause">一時停止</span></button>
+      </div>
+      <div class="quick">
+        <label><span data-t="shapePreset">形状プリセット</span><select id="profile"></select></label>
+        <label><span data-t="posePreset">姿勢プリセット</span><select id="stance"></select></label>
+      </div>
+      <div class="loads">
+        <label for="load" data-t="condition">荷重条件</label>
+        <select id="load">
+          <option value="dry" data-t="dry">陸上</option>
+          <option value="water" data-t="water">水中</option>
+          <option value="bearing" data-t="bearing">前腕で支える</option>
+          <option value="hybrid" data-t="hybrid">適応ブレンド</option>
+        </select>
+        <small id="loadTip" data-t="dryTip">一時停止して条件を変えると、同じ動きを比較できます。</small>
+      </div>
+      <section id="movement" class="pane">
+      <div class="actions">
+        <button data-action="run" aria-pressed="true"><i data-icon="run"></i><span data-t="run">走る</span></button>
+        <button data-action="jump" aria-pressed="false"><i data-icon="jump"></i><span data-t="jump">跳ぶ</span></button>
+        <button data-action="turn" aria-pressed="false"><i data-icon="turn"></i><span data-t="turn">回る</span></button>
+        <button data-action="rest" aria-pressed="false"><i data-icon="rest"></i><span data-t="rest">静止</span></button>
+      </div>
+      <div class="materialTarget">
+        <span data-t="material">素材</span>
+        <div class="switches" id="materialSides">
+          <button data-material="both" aria-pressed="true" data-t="both">両側</button>
+          <button data-material="1" aria-pressed="false" data-t="left">左側</button>
+          <button data-material="0" aria-pressed="false" data-t="right">右側</button>
+        </div>
+      </div>
+      <div class="sliders">
+        <label><span data-t="soft">柔らかさ</span><output id="sval" for="softness">54%</output>
+          <input id="softness" type="range" value="54" min="0" max="100"></label>
+        <label><span data-t="support">衣服のサポート</span><output id="pval" for="support">38%</output>
+          <input id="support" type="range" value="38" min="0" max="100"></label>
+      </div>
+      </section>
+      <section id="shaping" class="pane" hidden>
+        <div class="adjust">
+          <div class="switches" id="sides">
+            <button data-side="both" aria-pressed="true" data-t="both">両側</button>
+            <button data-side="1" aria-pressed="false" data-t="left">左側</button>
+            <button data-side="0" aria-pressed="false" data-t="right">右側</button>
+          </div>
+          <button id="resetProfile" class="muted" data-t="restore">リセット</button>
+        </div>
+        <div id="shapeDials" class="sliders dials"></div>
+        <div class="profileTools">
+          <button id="loadProfile" data-t="loadProfile">JSON 読込</button>
+          <button id="saveProfile" data-t="saveProfile">JSON 保存</button>
+          <input id="profileFile" type="file" hidden accept=".json,application/json">
+          <span role="status" id="profileStatus"></span>
+        </div>
+      </section>
+      <section id="posing" class="pane" hidden>
+        <div class="adjust"><button id="flip" data-t="mirror">左右反転</button>
+          <button id="resetStance" class="muted" data-t="restore">リセット</button></div>
+        <div id="poseDials" class="sliders dials"></div>
+      </section>
+      <button id="press"><i data-icon="tap"></i><span data-t="press">押して離す</span></button>
+      <section class="trace" aria-label="Vertical motion">
+        <div class="title traceHead">
+          <label><select id="pair"></select></label>
+          <div class="axes switches"><button data-axis="0" aria-pressed="false">X</button><button data-axis="1" aria-pressed="true">Y</button><button data-axis="2" aria-pressed="false">Z</button></div>
+        </div>
+        <canvas id="curve" role="img"></canvas>
+        <div class="legend live"><span id="seriesA" class="a">Upper</span><strong id="valueA">0.0</strong><span id="seriesB" class="b">Lower</span><strong id="valueB">0.0</strong><small id="duration">mm · 3 s</small></div>
+      </section>
+    </section>
+  </div>
+  <div class="caption">
+    <span><span data-t="local">ブラウザ内で動く軟部組織のニューラルシミュレーション</span> <span id="weight"></span></span>
+    <button id="more" aria-expanded="false" aria-controls="details"><span data-t="inspect">評価を見る</span><i data-icon="chevron"></i></button>
+  </div>
+  <section id="details" hidden>
+    <div class="testintro">
+      <h2 data-t="compare">予測とシミュレーション</h2>
+      <p data-t="about">陸上の合成動作で両モデルの出力を比較します。曲線は選択した組の最初の動作の中心点です。</p>
+        <label><span data-t="motion">動き</span><select id="case"></select></label>
+        <label><span data-t="shape">形状</span><select id="caseShape"></select></label>
+      <a href="https://github.com/trend29999/yuzu-softmotion/tree/main/studio" target="_blank" rel="noopener noreferrer"><span data-t="download">2.1 の重みを取得</span><i data-icon="external"></i></a>
+    </div>
+    <div class="result">
+      <div class="title"><h3 data-t="response">中心の変位</h3><span id="axname"></span></div>
+      <canvas id="comparison" role="img"></canvas>
+        <div class="legend"><span class="a">SoftMotion 2.1</span><span class="ref" data-t="teacher">シミュレータ</span><span class="base" data-t="baseline">SoftMotion 2.0</span></div>
+    </div>
+    <p class="metric" id="metric"></p>
+    <div class="gridStudy">
+      <div class="title"><h3 data-t="matrix">形状と動作別の誤差</h3><span>RMSE · mm</span></div>
+      <p data-t="cells">数値を選ぶと上の曲線が切り替わります。各セルは16本、全81点の結果で、濃い色ほど誤差が大きくなります。</p>
+      <div class="tableScroll"><table id="scores"></table></div>
+      <div id="focusScore" aria-live="polite"></div>
+    </div>
+    <p class="meta" data-t="limits">誤差は合成格子との比較です。グラフは局所座標で左右とも X 軸が外向きです。適応ブレンドはトルソーにバネと簡易制約を加えます。キャラクターのリグはスタジオで別途動作します。</p>
+  </section>
+  <section class="shoot" aria-labelledby="shoot-title">
+    <div>
+      <h2 id="shoot-title" data-t="shootHeading">ランウェイは彼女のもの。カメラはあなたの手に。</h2>
+      <p data-t="shootBody">Goddess Collection で水星のゆずの一歩を止め、カメラを回してお気に入りの一枚を撮影。スタジオでは SoftMotion 2.1 の予測に衣装と接触の制約が加わります。</p>
+      <a id="shootRun" href="https://uncensorcloud.com/mercury-yuzu/?lang=ja&amp;utm_source=github&amp;utm_medium=demo&amp;utm_campaign=softmotion_21#pose=run" data-t="shootRun">3D で走る姿を撮影</a>
+      <a id="gallery" href="https://uncensorcloud.com/ja/goddess-collection/?utm_source=github&amp;utm_medium=demo&amp;utm_campaign=softmotion_21" data-t="gallery">女神コレクションを見る</a>
+    </div>
+    <figure>
+      <div id="plot"><svg viewBox="0 0 500 177" aria-hidden="true"><path d="M35 159h450"/><text x="5" y="164">0</text><path d="M35 123h450"/><text x="5" y="128">10</text><path d="M35 87h450"/><text x="5" y="92">20</text><path d="M35 51h450"/><text x="5" y="56">30</text><path d="M35 15h450"/><text x="5" y="20">40</text><text x="35" y="176">0 s</text><text x="462" y="176">1 s</text><polyline stroke="#254dd7" points="35,159.000 42.5,159.000 50,159.000 57.5,159.000 65,159.000 72.5,159.000 80,159.000 87.5,159.000 95,159.000 102.5,159.000 110,159.000 117.5,159.000 125,158.998 132.5,158.993 140,158.970 147.5,158.892 155,158.656 162.5,158.018 170,156.482 177.5,153.201 185,146.966 192.5,136.436 200,120.651 207.5,99.749 215,75.604 222.5,52.053 230,34.357 237.5,27.518 245,33.698 252.5,51.001 260,75.441 267.5,103.267 275,131.360 282.5,155.641 290,139.484 297.5,124.395 305,115.837 312.5,113.953 320,117.790 327.5,125.534 335,135.211 342.5,145.133 350,153.796 357.5,154.798 365,149.817 372.5,146.341 380,144.718 387.5,144.818 395,146.274 402.5,148.610 410,151.390 417.5,154.246 425,156.789 432.5,157.627 440,156.222 447.5,155.027 455,154.410 462.5,154.344 470,154.726 477.5,155.442 485,156.367"/><polyline stroke="#00847f" points="35,159.000 42.5,159.000 50,159.000 57.5,159.000 65,159.000 72.5,159.000 80,159.000 87.5,159.000 95,159.000 102.5,159.000 110,159.000 117.5,159.000 125,158.999 132.5,158.995 140,158.981 147.5,158.932 155,158.783 162.5,158.385 170,157.438 177.5,155.437 185,151.689 192.5,145.463 200,136.307 207.5,124.436 215,110.985 222.5,97.922 230,87.568 237.5,81.887 245,81.859 252.5,87.252 260,96.869 267.5,109.044 275,122.083 282.5,134.553 290,145.394 297.5,153.904 305,157.021 312.5,153.577 320,151.669 327.5,151.164 335,151.612 342.5,152.608 350,153.846 357.5,155.112 365,156.278 372.5,157.276 380,158.077 387.5,158.655 395,158.719 402.5,158.467 410,158.304 417.5,158.254 425,158.307 432.5,158.445 440,158.637 447.5,158.845 455,158.921 462.5,158.776 470,158.673 477.5,158.627 485,158.634"/><polyline stroke="#ad5a14" points="35,159.000 42.5,159.000 50,159.000 57.5,159.000 65,159.000 72.5,159.000 80,159.000 87.5,159.000 95,159.000 102.5,159.000 110,159.000 117.5,159.000 125,158.998 132.5,158.993 140,158.971 147.5,158.895 155,158.667 162.5,158.056 170,156.602 177.5,153.532 185,147.793 192.5,138.346 200,124.869 207.5,108.722 215,93.282 222.5,82.553 230,79.127 237.5,83.429 245,94.091 252.5,108.727 260,124.855 267.5,140.009 275,148.152 282.5,143.244 290,137.316 297.5,134.352 305,134.305 312.5,137.100 320,142.129 327.5,148.102 335,153.864 342.5,157.685 350,154.777 357.5,152.127 365,150.834 372.5,150.936 380,152.095 387.5,153.849 395,155.801 402.5,157.678 410,158.636 417.5,157.434 425,156.656 432.5,156.313 440,156.339 447.5,156.654 455,157.174 462.5,157.805 470,158.418 477.5,158.598 485,158.234"/></svg></div>
+      <figcaption data-t="plotCaption">同じ着地に対する3条件の比較。1秒間の加重変位をミリメートルで表示。</figcaption>
+      <div class="plotKey"><span data-t="dry">陸上</span><span data-t="water">水中</span><span data-t="bearing">前腕で支える</span></div>
+    </figure>
+  </section>
+  <footer>
+    <a href="https://github.com/trend29999/yuzu-softmotion/blob/main/docs/technical.md" data-t="technical">SoftMotion の仕組み</a>
+    <a href="https://github.com/trend29999/yuzu-softmotion/blob/main/docs/roadmap.md" data-t="roadmap">キャラクター研究</a>
+    <a href="https://github.com/trend29999/yuzu-softmotion" data-t="model">モデルとコード</a>
+    <a href="THIRD_PARTY.txt" data-t="notices">サードパーティーの表示</a>
+  </footer>
+</main>
+</body>
+</html>
