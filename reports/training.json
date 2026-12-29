@@ -1,0 +1,860 @@
+{
+  "seed": 230,
+  "steps": 42000,
+  "batch": 64,
+  "width": 64,
+  "modes": 64,
+  "lr": 0.00136,
+  "parameters": 174400,
+  "pytorch": "2.3.1+cu118",
+  "device": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "validation": [
+    {
+      "step": 1,
+      "val_projected_mm": 18.554663,
+      "velocity_mm_per_frame": 3.373743,
+      "wall_s": 0.68
+    },
+    {
+      "step": 300,
+      "val_projected_mm": 3.241386,
+      "velocity_mm_per_frame": 1.08471,
+      "wall_s": 6.62
+    },
+    {
+      "step": 600,
+      "val_projected_mm": 2.403758,
+      "velocity_mm_per_frame": 0.820222,
+      "wall_s": 19.71
+    },
+    {
+      "step": 900,
+      "val_projected_mm": 2.017619,
+      "velocity_mm_per_frame": 0.720573,
+      "wall_s": 27.72
+    },
+    {
+      "step": 1200,
+      "val_projected_mm": 1.82232,
+      "velocity_mm_per_frame": 0.642217,
+      "wall_s": 35.25
+    },
+    {
+      "step": 1500,
+      "val_projected_mm": 1.656126,
+      "velocity_mm_per_frame": 0.592166,
+      "wall_s": 43.26
+    },
+    {
+      "step": 1800,
+      "val_projected_mm": 1.551146,
+      "velocity_mm_per_frame": 0.567101,
+      "wall_s": 52.3
+    },
+    {
+      "step": 2100,
+      "val_projected_mm": 1.521691,
+      "velocity_mm_per_frame": 0.561775,
+      "wall_s": 60.08
+    },
+    {
+      "step": 2400,
+      "val_projected_mm": 1.425425,
+      "velocity_mm_per_frame": 0.526396,
+      "wall_s": 67.48
+    },
+    {
+      "step": 2700,
+      "val_projected_mm": 1.35033,
+      "velocity_mm_per_frame": 0.500428,
+      "wall_s": 74.66
+    },
+    {
+      "step": 3000,
+      "val_projected_mm": 1.436011,
+      "velocity_mm_per_frame": 0.496836,
+      "wall_s": 81.06
+    },
+    {
+      "step": 3300,
+      "val_projected_mm": 1.276755,
+      "velocity_mm_per_frame": 0.473885,
+      "wall_s": 87.0
+    },
+    {
+      "step": 3600,
+      "val_projected_mm": 1.243636,
+      "velocity_mm_per_frame": 0.467865,
+      "wall_s": 92.42
+    },
+    {
+      "step": 3900,
+      "val_projected_mm": 1.253828,
+      "velocity_mm_per_frame": 0.46511,
+      "wall_s": 97.3
+    },
+    {
+      "step": 4200,
+      "val_projected_mm": 1.171636,
+      "velocity_mm_per_frame": 0.442729,
+      "wall_s": 105.36
+    },
+    {
+      "step": 4500,
+      "val_projected_mm": 1.138349,
+      "velocity_mm_per_frame": 0.436119,
+      "wall_s": 113.32
+    },
+    {
+      "step": 4800,
+      "val_projected_mm": 1.139514,
+      "velocity_mm_per_frame": 0.421764,
+      "wall_s": 124.15
+    },
+    {
+      "step": 5100,
+      "val_projected_mm": 1.064516,
+      "velocity_mm_per_frame": 0.412576,
+      "wall_s": 129.5
+    },
+    {
+      "step": 5400,
+      "val_projected_mm": 1.079181,
+      "velocity_mm_per_frame": 0.411346,
+      "wall_s": 133.14
+    },
+    {
+      "step": 5700,
+      "val_projected_mm": 1.226383,
+      "velocity_mm_per_frame": 0.450578,
+      "wall_s": 136.66
+    },
+    {
+      "step": 6000,
+      "val_projected_mm": 1.039107,
+      "velocity_mm_per_frame": 0.402253,
+      "wall_s": 140.2
+    },
+    {
+      "step": 6300,
+      "val_projected_mm": 1.031629,
+      "velocity_mm_per_frame": 0.397821,
+      "wall_s": 144.2
+    },
+    {
+      "step": 6600,
+      "val_projected_mm": 1.05304,
+      "velocity_mm_per_frame": 0.401571,
+      "wall_s": 148.85
+    },
+    {
+      "step": 6900,
+      "val_projected_mm": 1.045083,
+      "velocity_mm_per_frame": 0.392592,
+      "wall_s": 153.85
+    },
+    {
+      "step": 7200,
+      "val_projected_mm": 1.018106,
+      "velocity_mm_per_frame": 0.392558,
+      "wall_s": 158.81
+    },
+    {
+      "step": 7500,
+      "val_projected_mm": 0.956692,
+      "velocity_mm_per_frame": 0.378939,
+      "wall_s": 165.84
+    },
+    {
+      "step": 7800,
+      "val_projected_mm": 1.007961,
+      "velocity_mm_per_frame": 0.377946,
+      "wall_s": 170.7
+    },
+    {
+      "step": 8100,
+      "val_projected_mm": 0.921553,
+      "velocity_mm_per_frame": 0.363721,
+      "wall_s": 175.34
+    },
+    {
+      "step": 8400,
+      "val_projected_mm": 0.923639,
+      "velocity_mm_per_frame": 0.36818,
+      "wall_s": 180.19
+    },
+    {
+      "step": 8700,
+      "val_projected_mm": 0.968233,
+      "velocity_mm_per_frame": 0.377878,
+      "wall_s": 184.95
+    },
+    {
+      "step": 9000,
+      "val_projected_mm": 0.954289,
+      "velocity_mm_per_frame": 0.369099,
+      "wall_s": 190.98
+    },
+    {
+      "step": 9300,
+      "val_projected_mm": 0.917542,
+      "velocity_mm_per_frame": 0.358728,
+      "wall_s": 196.82
+    },
+    {
+      "step": 9600,
+      "val_projected_mm": 0.889882,
+      "velocity_mm_per_frame": 0.353103,
+      "wall_s": 202.47
+    },
+    {
+      "step": 9900,
+      "val_projected_mm": 0.901057,
+      "velocity_mm_per_frame": 0.360855,
+      "wall_s": 207.18
+    },
+    {
+      "step": 10200,
+      "val_projected_mm": 0.895271,
+      "velocity_mm_per_frame": 0.352929,
+      "wall_s": 215.12
+    },
+    {
+      "step": 10500,
+      "val_projected_mm": 0.890999,
+      "velocity_mm_per_frame": 0.349603,
+      "wall_s": 220.57
+    },
+    {
+      "step": 10800,
+      "val_projected_mm": 0.936185,
+      "velocity_mm_per_frame": 0.352501,
+      "wall_s": 225.96
+    },
+    {
+      "step": 11100,
+      "val_projected_mm": 0.862871,
+      "velocity_mm_per_frame": 0.346668,
+      "wall_s": 231.93
+    },
+    {
+      "step": 11400,
+      "val_projected_mm": 0.896728,
+      "velocity_mm_per_frame": 0.345544,
+      "wall_s": 235.92
+    },
+    {
+      "step": 11700,
+      "val_projected_mm": 0.857864,
+      "velocity_mm_per_frame": 0.337175,
+      "wall_s": 240.01
+    },
+    {
+      "step": 12000,
+      "val_projected_mm": 0.850263,
+      "velocity_mm_per_frame": 0.339164,
+      "wall_s": 244.64
+    },
+    {
+      "step": 12300,
+      "val_projected_mm": 0.829747,
+      "velocity_mm_per_frame": 0.337137,
+      "wall_s": 249.16
+    },
+    {
+      "step": 12600,
+      "val_projected_mm": 0.813198,
+      "velocity_mm_per_frame": 0.332296,
+      "wall_s": 254.1
+    },
+    {
+      "step": 12900,
+      "val_projected_mm": 0.801412,
+      "velocity_mm_per_frame": 0.329635,
+      "wall_s": 258.75
+    },
+    {
+      "step": 13200,
+      "val_projected_mm": 0.797397,
+      "velocity_mm_per_frame": 0.327219,
+      "wall_s": 262.11
+    },
+    {
+      "step": 13500,
+      "val_projected_mm": 0.826793,
+      "velocity_mm_per_frame": 0.333426,
+      "wall_s": 265.76
+    },
+    {
+      "step": 13800,
+      "val_projected_mm": 0.783622,
+      "velocity_mm_per_frame": 0.320996,
+      "wall_s": 269.33
+    },
+    {
+      "step": 14100,
+      "val_projected_mm": 0.785087,
+      "velocity_mm_per_frame": 0.320231,
+      "wall_s": 272.51
+    },
+    {
+      "step": 14400,
+      "val_projected_mm": 0.791953,
+      "velocity_mm_per_frame": 0.325825,
+      "wall_s": 276.83
+    },
+    {
+      "step": 14700,
+      "val_projected_mm": 0.790884,
+      "velocity_mm_per_frame": 0.324201,
+      "wall_s": 280.58
+    },
+    {
+      "step": 15000,
+      "val_projected_mm": 0.790803,
+      "velocity_mm_per_frame": 0.322296,
+      "wall_s": 284.39
+    },
+    {
+      "step": 15300,
+      "val_projected_mm": 0.774842,
+      "velocity_mm_per_frame": 0.318136,
+      "wall_s": 287.71
+    },
+    {
+      "step": 15600,
+      "val_projected_mm": 0.834865,
+      "velocity_mm_per_frame": 0.317983,
+      "wall_s": 291.49
+    },
+    {
+      "step": 15900,
+      "val_projected_mm": 0.759019,
+      "velocity_mm_per_frame": 0.314037,
+      "wall_s": 294.66
+    },
+    {
+      "step": 16200,
+      "val_projected_mm": 0.767677,
+      "velocity_mm_per_frame": 0.314022,
+      "wall_s": 298.37
+    },
+    {
+      "step": 16500,
+      "val_projected_mm": 0.745882,
+      "velocity_mm_per_frame": 0.309839,
+      "wall_s": 303.53
+    },
+    {
+      "step": 16800,
+      "val_projected_mm": 0.770311,
+      "velocity_mm_per_frame": 0.313606,
+      "wall_s": 309.08
+    },
+    {
+      "step": 17100,
+      "val_projected_mm": 0.763565,
+      "velocity_mm_per_frame": 0.310488,
+      "wall_s": 315.39
+    },
+    {
+      "step": 17400,
+      "val_projected_mm": 0.748696,
+      "velocity_mm_per_frame": 0.305568,
+      "wall_s": 321.45
+    },
+    {
+      "step": 17700,
+      "val_projected_mm": 0.749265,
+      "velocity_mm_per_frame": 0.310225,
+      "wall_s": 325.69
+    },
+    {
+      "step": 18000,
+      "val_projected_mm": 0.725861,
+      "velocity_mm_per_frame": 0.305627,
+      "wall_s": 330.08
+    },
+    {
+      "step": 18300,
+      "val_projected_mm": 0.717564,
+      "velocity_mm_per_frame": 0.300559,
+      "wall_s": 333.96
+    },
+    {
+      "step": 18600,
+      "val_projected_mm": 0.74032,
+      "velocity_mm_per_frame": 0.306707,
+      "wall_s": 337.54
+    },
+    {
+      "step": 18900,
+      "val_projected_mm": 0.705674,
+      "velocity_mm_per_frame": 0.299315,
+      "wall_s": 341.45
+    },
+    {
+      "step": 19200,
+      "val_projected_mm": 0.708529,
+      "velocity_mm_per_frame": 0.300607,
+      "wall_s": 344.56
+    },
+    {
+      "step": 19500,
+      "val_projected_mm": 0.716836,
+      "velocity_mm_per_frame": 0.299632,
+      "wall_s": 348.28
+    },
+    {
+      "step": 19800,
+      "val_projected_mm": 0.707495,
+      "velocity_mm_per_frame": 0.296916,
+      "wall_s": 352.62
+    },
+    {
+      "step": 20100,
+      "val_projected_mm": 0.70023,
+      "velocity_mm_per_frame": 0.296169,
+      "wall_s": 357.94
+    },
+    {
+      "step": 20400,
+      "val_projected_mm": 0.688917,
+      "velocity_mm_per_frame": 0.292709,
+      "wall_s": 364.36
+    },
+    {
+      "step": 20700,
+      "val_projected_mm": 0.704315,
+      "velocity_mm_per_frame": 0.296266,
+      "wall_s": 369.94
+    },
+    {
+      "step": 21000,
+      "val_projected_mm": 0.721568,
+      "velocity_mm_per_frame": 0.301938,
+      "wall_s": 374.75
+    },
+    {
+      "step": 21300,
+      "val_projected_mm": 0.699485,
+      "velocity_mm_per_frame": 0.294089,
+      "wall_s": 379.89
+    },
+    {
+      "step": 21600,
+      "val_projected_mm": 0.685803,
+      "velocity_mm_per_frame": 0.292214,
+      "wall_s": 385.54
+    },
+    {
+      "step": 21900,
+      "val_projected_mm": 0.683224,
+      "velocity_mm_per_frame": 0.290018,
+      "wall_s": 389.26
+    },
+    {
+      "step": 22200,
+      "val_projected_mm": 0.687881,
+      "velocity_mm_per_frame": 0.292845,
+      "wall_s": 392.92
+    },
+    {
+      "step": 22500,
+      "val_projected_mm": 0.672838,
+      "velocity_mm_per_frame": 0.288089,
+      "wall_s": 398.2
+    },
+    {
+      "step": 22800,
+      "val_projected_mm": 0.671035,
+      "velocity_mm_per_frame": 0.287067,
+      "wall_s": 402.34
+    },
+    {
+      "step": 23100,
+      "val_projected_mm": 0.681818,
+      "velocity_mm_per_frame": 0.288965,
+      "wall_s": 408.07
+    },
+    {
+      "step": 23400,
+      "val_projected_mm": 0.669368,
+      "velocity_mm_per_frame": 0.285126,
+      "wall_s": 413.8
+    },
+    {
+      "step": 23700,
+      "val_projected_mm": 0.667501,
+      "velocity_mm_per_frame": 0.287193,
+      "wall_s": 420.34
+    },
+    {
+      "step": 24000,
+      "val_projected_mm": 0.658752,
+      "velocity_mm_per_frame": 0.282645,
+      "wall_s": 425.96
+    },
+    {
+      "step": 24300,
+      "val_projected_mm": 0.663157,
+      "velocity_mm_per_frame": 0.285983,
+      "wall_s": 429.58
+    },
+    {
+      "step": 24600,
+      "val_projected_mm": 0.649727,
+      "velocity_mm_per_frame": 0.281695,
+      "wall_s": 433.4
+    },
+    {
+      "step": 24900,
+      "val_projected_mm": 0.648462,
+      "velocity_mm_per_frame": 0.280548,
+      "wall_s": 438.5
+    },
+    {
+      "step": 25200,
+      "val_projected_mm": 0.666675,
+      "velocity_mm_per_frame": 0.282972,
+      "wall_s": 443.45
+    },
+    {
+      "step": 25500,
+      "val_projected_mm": 0.650023,
+      "velocity_mm_per_frame": 0.281082,
+      "wall_s": 456.78
+    },
+    {
+      "step": 25800,
+      "val_projected_mm": 0.654465,
+      "velocity_mm_per_frame": 0.280685,
+      "wall_s": 467.72
+    },
+    {
+      "step": 26100,
+      "val_projected_mm": 0.642248,
+      "velocity_mm_per_frame": 0.27827,
+      "wall_s": 478.09
+    },
+    {
+      "step": 26400,
+      "val_projected_mm": 0.644321,
+      "velocity_mm_per_frame": 0.278653,
+      "wall_s": 488.92
+    },
+    {
+      "step": 26700,
+      "val_projected_mm": 0.634883,
+      "velocity_mm_per_frame": 0.274884,
+      "wall_s": 507.84
+    },
+    {
+      "step": 27000,
+      "val_projected_mm": 0.635726,
+      "velocity_mm_per_frame": 0.277772,
+      "wall_s": 529.52
+    },
+    {
+      "step": 27300,
+      "val_projected_mm": 0.635223,
+      "velocity_mm_per_frame": 0.276471,
+      "wall_s": 556.63
+    },
+    {
+      "step": 27600,
+      "val_projected_mm": 0.623035,
+      "velocity_mm_per_frame": 0.274307,
+      "wall_s": 577.36
+    },
+    {
+      "step": 27900,
+      "val_projected_mm": 0.637476,
+      "velocity_mm_per_frame": 0.276316,
+      "wall_s": 593.02
+    },
+    {
+      "step": 28200,
+      "val_projected_mm": 0.629414,
+      "velocity_mm_per_frame": 0.274768,
+      "wall_s": 611.86
+    },
+    {
+      "step": 28500,
+      "val_projected_mm": 0.625764,
+      "velocity_mm_per_frame": 0.275016,
+      "wall_s": 629.78
+    },
+    {
+      "step": 28800,
+      "val_projected_mm": 0.630813,
+      "velocity_mm_per_frame": 0.272988,
+      "wall_s": 651.97
+    },
+    {
+      "step": 29100,
+      "val_projected_mm": 0.619895,
+      "velocity_mm_per_frame": 0.272602,
+      "wall_s": 670.63
+    },
+    {
+      "step": 29400,
+      "val_projected_mm": 0.622296,
+      "velocity_mm_per_frame": 0.274246,
+      "wall_s": 688.6
+    },
+    {
+      "step": 29700,
+      "val_projected_mm": 0.616975,
+      "velocity_mm_per_frame": 0.270767,
+      "wall_s": 707.0
+    },
+    {
+      "step": 30000,
+      "val_projected_mm": 0.621045,
+      "velocity_mm_per_frame": 0.274639,
+      "wall_s": 729.88
+    },
+    {
+      "step": 30300,
+      "val_projected_mm": 0.619401,
+      "velocity_mm_per_frame": 0.271761,
+      "wall_s": 750.41
+    },
+    {
+      "step": 30600,
+      "val_projected_mm": 0.609389,
+      "velocity_mm_per_frame": 0.270099,
+      "wall_s": 768.43
+    },
+    {
+      "step": 30900,
+      "val_projected_mm": 0.61186,
+      "velocity_mm_per_frame": 0.270706,
+      "wall_s": 782.6
+    },
+    {
+      "step": 31200,
+      "val_projected_mm": 0.608889,
+      "velocity_mm_per_frame": 0.269186,
+      "wall_s": 793.87
+    },
+    {
+      "step": 31500,
+      "val_projected_mm": 0.606678,
+      "velocity_mm_per_frame": 0.269049,
+      "wall_s": 807.17
+    },
+    {
+      "step": 31800,
+      "val_projected_mm": 0.601117,
+      "velocity_mm_per_frame": 0.267847,
+      "wall_s": 824.98
+    },
+    {
+      "step": 32100,
+      "val_projected_mm": 0.605148,
+      "velocity_mm_per_frame": 0.268817,
+      "wall_s": 835.87
+    },
+    {
+      "step": 32400,
+      "val_projected_mm": 0.605739,
+      "velocity_mm_per_frame": 0.268312,
+      "wall_s": 849.87
+    },
+    {
+      "step": 32700,
+      "val_projected_mm": 0.607727,
+      "velocity_mm_per_frame": 0.270072,
+      "wall_s": 864.96
+    },
+    {
+      "step": 33000,
+      "val_projected_mm": 0.599412,
+      "velocity_mm_per_frame": 0.267097,
+      "wall_s": 882.71
+    },
+    {
+      "step": 33300,
+      "val_projected_mm": 0.602701,
+      "velocity_mm_per_frame": 0.267844,
+      "wall_s": 905.2
+    },
+    {
+      "step": 33600,
+      "val_projected_mm": 0.597592,
+      "velocity_mm_per_frame": 0.26591,
+      "wall_s": 929.14
+    },
+    {
+      "step": 33900,
+      "val_projected_mm": 0.595083,
+      "velocity_mm_per_frame": 0.26572,
+      "wall_s": 948.89
+    },
+    {
+      "step": 34200,
+      "val_projected_mm": 0.594494,
+      "velocity_mm_per_frame": 0.265622,
+      "wall_s": 970.89
+    },
+    {
+      "step": 34500,
+      "val_projected_mm": 0.594183,
+      "velocity_mm_per_frame": 0.264672,
+      "wall_s": 985.22
+    },
+    {
+      "step": 34800,
+      "val_projected_mm": 0.593033,
+      "velocity_mm_per_frame": 0.26448,
+      "wall_s": 999.92
+    },
+    {
+      "step": 35100,
+      "val_projected_mm": 0.592768,
+      "velocity_mm_per_frame": 0.264716,
+      "wall_s": 1021.56
+    },
+    {
+      "step": 35400,
+      "val_projected_mm": 0.596735,
+      "velocity_mm_per_frame": 0.266661,
+      "wall_s": 1036.0
+    },
+    {
+      "step": 35700,
+      "val_projected_mm": 0.591839,
+      "velocity_mm_per_frame": 0.26469,
+      "wall_s": 1058.8
+    },
+    {
+      "step": 36000,
+      "val_projected_mm": 0.590468,
+      "velocity_mm_per_frame": 0.264279,
+      "wall_s": 1078.23
+    },
+    {
+      "step": 36300,
+      "val_projected_mm": 0.588807,
+      "velocity_mm_per_frame": 0.263796,
+      "wall_s": 1103.93
+    },
+    {
+      "step": 36600,
+      "val_projected_mm": 0.590057,
+      "velocity_mm_per_frame": 0.263927,
+      "wall_s": 1122.6
+    },
+    {
+      "step": 36900,
+      "val_projected_mm": 0.592211,
+      "velocity_mm_per_frame": 0.264944,
+      "wall_s": 1140.02
+    },
+    {
+      "step": 37200,
+      "val_projected_mm": 0.588082,
+      "velocity_mm_per_frame": 0.26325,
+      "wall_s": 1155.21
+    },
+    {
+      "step": 37500,
+      "val_projected_mm": 0.589229,
+      "velocity_mm_per_frame": 0.263983,
+      "wall_s": 1172.86
+    },
+    {
+      "step": 37800,
+      "val_projected_mm": 0.590116,
+      "velocity_mm_per_frame": 0.264518,
+      "wall_s": 1191.25
+    },
+    {
+      "step": 38100,
+      "val_projected_mm": 0.586903,
+      "velocity_mm_per_frame": 0.263182,
+      "wall_s": 1207.09
+    },
+    {
+      "step": 38400,
+      "val_projected_mm": 0.586452,
+      "velocity_mm_per_frame": 0.262969,
+      "wall_s": 1211.17
+    },
+    {
+      "step": 38700,
+      "val_projected_mm": 0.585227,
+      "velocity_mm_per_frame": 0.262636,
+      "wall_s": 1215.12
+    },
+    {
+      "step": 39000,
+      "val_projected_mm": 0.583431,
+      "velocity_mm_per_frame": 0.261696,
+      "wall_s": 1218.53
+    },
+    {
+      "step": 39300,
+      "val_projected_mm": 0.585138,
+      "velocity_mm_per_frame": 0.262265,
+      "wall_s": 1222.35
+    },
+    {
+      "step": 39600,
+      "val_projected_mm": 0.583813,
+      "velocity_mm_per_frame": 0.261602,
+      "wall_s": 1225.68
+    },
+    {
+      "step": 39900,
+      "val_projected_mm": 0.583641,
+      "velocity_mm_per_frame": 0.262369,
+      "wall_s": 1231.2
+    },
+    {
+      "step": 40200,
+      "val_projected_mm": 0.582717,
+      "velocity_mm_per_frame": 0.261929,
+      "wall_s": 1235.14
+    },
+    {
+      "step": 40500,
+      "val_projected_mm": 0.584417,
+      "velocity_mm_per_frame": 0.261995,
+      "wall_s": 1238.6
+    },
+    {
+      "step": 40800,
+      "val_projected_mm": 0.583759,
+      "velocity_mm_per_frame": 0.262072,
+      "wall_s": 1241.26
+    },
+    {
+      "step": 41100,
+      "val_projected_mm": 0.584221,
+      "velocity_mm_per_frame": 0.262449,
+      "wall_s": 1243.57
+    },
+    {
+      "step": 41400,
+      "val_projected_mm": 0.582177,
+      "velocity_mm_per_frame": 0.26173,
+      "wall_s": 1246.34
+    },
+    {
+      "step": 41700,
+      "val_projected_mm": 0.583591,
+      "velocity_mm_per_frame": 0.26212,
+      "wall_s": 1249.06
+    },
+    {
+      "step": 42000,
+      "val_projected_mm": 0.580575,
+      "velocity_mm_per_frame": 0.261215,
+      "wall_s": 1251.48
+    }
+  ],
+  "best_step": 42000
+}

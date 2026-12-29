@@ -1,0 +1,237 @@
+{
+  "model": "3437352b28b883e76f90f2eac352cc884514c593ee050ac716cc94ddc86172ee",
+  "legacy": "29957e5c90a6718e00f4db86fc6a76797802b8368744b8fa7f92531cdb8bca84",
+  "parameters": 175552,
+  "bytes": 768016,
+  "definition": "sqrt(mean over clips, time and sites of squared Euclidean displacement error in mm) vs synthetic teacher, full field",
+  "training_steps": 86800,
+  "source": "Historical evaluation. Original rig and training inputs are excluded.",
+  "results": {
+    "known": {
+      "sequences": 684,
+      "frames": 240,
+      "legacyCalibration": true,
+      "legacy": {
+        "rmse": 7.865533,
+        "velocity_per_frame": 0.892235,
+        "pooled": 8.180674,
+        "p95_clip": 20.078834
+      },
+      "water": {
+        "sequences": 114,
+        "legacy": {
+          "rmse": 17.741218,
+          "velocity_per_frame": 1.320859,
+          "pooled": 18.77598,
+          "p95_clip": 25.893917
+        },
+        "studio": {
+          "rmse": 0.217315,
+          "velocity_per_frame": 0.082555,
+          "pooled": 0.147338,
+          "p95_clip": 0.431269
+        }
+      },
+      "bearing": {
+        "sequences": 114,
+        "legacy": {
+          "rmse": 5.888445,
+          "velocity_per_frame": 0.922413,
+          "pooled": 5.458736,
+          "p95_clip": 12.716303
+        },
+        "studio": {
+          "rmse": 0.930513,
+          "velocity_per_frame": 0.339844,
+          "pooled": 0.578072,
+          "p95_clip": 1.688644
+        }
+      },
+      "dry": {
+        "sequences": 456,
+        "legacy": {
+          "rmse": 2.33319,
+          "velocity_per_frame": 0.738407,
+          "pooled": 2.191193,
+          "p95_clip": 4.767975
+        },
+        "studio": {
+          "rmse": 0.700944,
+          "velocity_per_frame": 0.310837,
+          "pooled": 0.464571,
+          "p95_clip": 1.572834
+        }
+      },
+      "studio": {
+        "rmse": 0.692624,
+        "velocity_per_frame": 0.291201,
+        "pooled": 0.450774,
+        "p95_clip": 1.52521
+      },
+      "improved_count": 57,
+      "reduction_pct": 91.194
+    },
+    "unseen": {
+      "sequences": 1280,
+      "frames": 240,
+      "legacyCalibration": true,
+      "legacy": {
+        "rmse": 7.454265,
+        "velocity_per_frame": 0.799158,
+        "pooled": 7.803305,
+        "p95_clip": 18.768218
+      },
+      "water": {
+        "sequences": 241,
+        "legacy": {
+          "rmse": 16.26964,
+          "velocity_per_frame": 1.127464,
+          "pooled": 17.270205,
+          "p95_clip": 23.842424
+        },
+        "studio": {
+          "rmse": 0.206058,
+          "velocity_per_frame": 0.079375,
+          "pooled": 0.142917,
+          "p95_clip": 0.403078
+        }
+      },
+      "bearing": {
+        "sequences": 225,
+        "legacy": {
+          "rmse": 5.073505,
+          "velocity_per_frame": 1.14742,
+          "pooled": 4.628069,
+          "p95_clip": 9.943453
+        },
+        "studio": {
+          "rmse": 0.797558,
+          "velocity_per_frame": 0.337738,
+          "pooled": 0.520483,
+          "p95_clip": 1.479224
+        }
+      },
+      "dry": {
+        "sequences": 814,
+        "legacy": {
+          "rmse": 1.375448,
+          "velocity_per_frame": 0.513806,
+          "pooled": 1.234869,
+          "p95_clip": 3.082862
+        },
+        "studio": {
+          "rmse": 0.57319,
+          "velocity_per_frame": 0.271125,
+          "pooled": 0.369488,
+          "p95_clip": 1.149347
+        }
+      },
+      "studio": {
+        "rmse": 0.573362,
+        "velocity_per_frame": 0.260737,
+        "pooled": 0.371866,
+        "p95_clip": 1.157384
+      },
+      "reduction_pct": 92.308
+    },
+    "edge": {
+      "sequences": 512,
+      "frames": 240,
+      "legacyCalibration": true,
+      "legacy": {
+        "rmse": 7.237733,
+        "velocity_per_frame": 0.838571,
+        "pooled": 7.542573,
+        "p95_clip": 17.979903
+      },
+      "water": {
+        "sequences": 85,
+        "legacy": {
+          "rmse": 16.376222,
+          "velocity_per_frame": 1.206802,
+          "pooled": 17.365762,
+          "p95_clip": 24.647409
+        },
+        "studio": {
+          "rmse": 0.234921,
+          "velocity_per_frame": 0.086915,
+          "pooled": 0.158679,
+          "p95_clip": 0.412131
+        }
+      },
+      "bearing": {
+        "sequences": 88,
+        "legacy": {
+          "rmse": 4.986361,
+          "velocity_per_frame": 1.013433,
+          "pooled": 4.468068,
+          "p95_clip": 9.319752
+        },
+        "studio": {
+          "rmse": 0.891531,
+          "velocity_per_frame": 0.334058,
+          "pooled": 0.51468,
+          "p95_clip": 1.578875
+        }
+      },
+      "dry": {
+        "sequences": 339,
+        "legacy": {
+          "rmse": 2.328253,
+          "velocity_per_frame": 0.655962,
+          "pooled": 2.264033,
+          "p95_clip": 4.805714
+        },
+        "studio": {
+          "rmse": 0.663093,
+          "velocity_per_frame": 0.299788,
+          "pooled": 0.444046,
+          "p95_clip": 1.296496
+        }
+      },
+      "studio": {
+        "rmse": 0.660982,
+        "velocity_per_frame": 0.282737,
+        "pooled": 0.424573,
+        "p95_clip": 1.297513
+      },
+      "reduction_pct": 90.868
+    },
+    "v2-test": {
+      "sequences": 1024,
+      "frames": 240,
+      "legacyCalibration": false,
+      "legacy": {
+        "rmse": 0.58161,
+        "velocity_per_frame": 0.260676,
+        "pooled": 0.382988,
+        "p95_clip": 1.245087
+      },
+      "studio": {
+        "rmse": 0.574791,
+        "velocity_per_frame": 0.256326,
+        "pooled": 0.36398,
+        "p95_clip": 1.201275
+      },
+      "reduction_pct": 1.172
+    },
+    "v2-challenge": {
+      "sequences": 1024,
+      "frames": 240,
+      "legacyCalibration": false,
+      "legacy": {
+        "rmse": 0.292381,
+        "velocity_per_frame": 0.097705,
+        "pooled": 0.168314,
+        "p95_clip": 0.610445
+      },
+      "studio": {
+        "rmse": 0.277005,
+        "velocity_per_frame": 0.091147,
+        "pooled": 0.150615,
+        "p95_clip": 0.581495
+      },
+      "reduction_pct": 5.259
+    }
+  }
+}

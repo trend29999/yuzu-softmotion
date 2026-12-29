@@ -1,0 +1,23 @@
+name: Report a motion problem
+description: Share a reproducible issue with the public SoftMotion demo or runtime.
+title: "[Motion] "
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Browser or runtime and version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: "Include version, pose, motion, condition and controls. Omit personal information, private assets and authenticated links."
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: What did you expect to see and what happened?
+    validations:
+      required: true

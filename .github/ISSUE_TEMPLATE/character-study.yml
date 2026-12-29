@@ -1,0 +1,31 @@
+name: Goddess Collection portrait idea
+description: Suggest an original scene, movement or character direction for future tests.
+title: "[Portrait study] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public discussion only. Keep account details, personal data and third-party character files out of your post. These concepts are exploratory."
+  - type: dropdown
+    id: concept
+    attributes:
+      label: Which portrait would you try first?
+      options:
+        - Mercury Yuzu in a new scene
+        - Cleopatra under sunset light
+        - Daji in a moonlit courtyard
+        - Nyra, a silver-haired duelist
+        - A different original concept
+    validations:
+      required: true
+  - type: textarea
+    id: moment
+    attributes:
+      label: Which moment would you freeze, and from what camera angle?
+      placeholder: "As she turns toward the sun, frame the reflection in her crown from behind."
+    validations:
+      required: true
+  - type: textarea
+    id: return
+    attributes:
+      label: What would make you come back for a second shoot?
+      description: "Describe a camera tool, lighting setup, outfit or motion you would use."

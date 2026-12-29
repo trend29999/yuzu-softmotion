@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.venv/
+.env*
+*.log
+node_modules/
+.cache/
+work/
+.DS_Store

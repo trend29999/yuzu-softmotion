@@ -1,0 +1,40 @@
+{
+  "clips": {
+    "train": 24576,
+    "valid": 768,
+    "test": 1024,
+    "challenge": 1024
+  },
+  "seeds": {
+    "train": 4567001,
+    "valid": 4580023,
+    "test": 4610107,
+    "challenge": 4812001
+  },
+  "frames": 240,
+  "held_out_profiles": 8,
+  "held_out_tasks": [
+    "fold",
+    "supine",
+    "side",
+    "reach",
+    "compress",
+    "twist",
+    "landing",
+    "release"
+  ],
+  "exclusion_radius": 0.64,
+  "minimum_distance": {
+    "train": 0.640129804611206,
+    "valid": 0.6421747207641602,
+    "test": 0.653407871723175
+  },
+  "training_energy_retained": {
+    "12": 0.9950611751873225,
+    "24": 0.9992464548752122,
+    "32": 0.9996866843517817,
+    "48": 0.9999228225924102,
+    "64": 0.9999711268522151,
+    "96": 0.999995178468921
+  }
+}

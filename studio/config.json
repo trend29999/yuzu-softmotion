@@ -1,0 +1,86 @@
+{
+  "architecture": "Yuzu-SoftMotion-Studio-2.1",
+  "version": "2.1.0",
+  "weight_file": "yuzu-softmotion-studio.safetensors",
+  "sha256": "3437352b28b883e76f90f2eac352cc884514c593ee050ac716cc94ddc86172ee",
+  "bytes": 768016,
+  "sample_rate_hz": 60,
+  "receptive_field_frames": 141,
+  "trainable_parameters": 175552,
+  "fixed_basis_values": 15552,
+  "domain": "studio-domain.json",
+  "input": {
+    "shape": [
+      "batch",
+      "frames",
+      24
+    ],
+    "channels": [
+      "ax",
+      "ay",
+      "az",
+      "tx",
+      "ty",
+      "tz",
+      "u",
+      "v",
+      "softness",
+      "support",
+      "projection",
+      "width",
+      "height",
+      "drop",
+      "fullness",
+      "spacing",
+      "gx",
+      "gy",
+      "gz",
+      "reach",
+      "compression",
+      "twist",
+      "immersion",
+      "bearing"
+    ],
+    "rest": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.5,
+      0.4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "output": {
+    "shape": [
+      "batch",
+      "frames",
+      9,
+      9,
+      3
+    ],
+    "units": "mm",
+    "axes": [
+      "outward",
+      "up",
+      "forward"
+    ]
+  }
+}

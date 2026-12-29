@@ -1,0 +1,19 @@
+{
+  "vertices": 54441,
+  "triangles": 108878,
+  "samples": 832,
+  "collapsed": 0,
+  "reversed": 0,
+  "minimum_area_ratio": 0.14951505543194907,
+  "minimum_signed_volume_ratio": 0.08471068236644004,
+  "worst": {
+    "profile": "corner17",
+    "pose": "compress",
+    "frame": 100,
+    "rest_position": [
+      0.11961700022220612,
+      0.0632207840681076,
+      0.11460763216018677
+    ]
+  }
+}

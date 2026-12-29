@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the version used and specify whether you evaluated the neural field or the adaptive blend."
+authors:
+  - name: "uncensorcloud"
+title: "Yuzu SoftMotion 2.1 for Goddess Collection"
+type: software
+version: 2.1.0
+repository-code: "https://github.com/trend29999/yuzu-softmotion"
+url: "https://trend29999.github.io/yuzu-softmotion/"
+abstract: "A 60 Hz causal model for soft tissue animation with 24 control channels per patch. The release includes browser and PyTorch inference, a synthetic simulator and a portable example of adaptive spring and contact projection."
+keywords:
+  - secondary motion
+  - real-time animation
+  - character animation
+  - soft tissue simulation
+  - Three.js
+  - PyTorch

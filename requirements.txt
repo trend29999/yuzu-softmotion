@@ -1,0 +1,9 @@
+# Reference training and evaluation environment on Python 3.12
+# A platform-specific PyTorch 2.3.1 build also satisfies this constraint.
+torch==2.3.1
+safetensors==0.8.0
+numpy==1.26.4
+numba==0.60.0
+scipy==1.14.0
+# Only needed to regenerate the included dress form
+scikit-image==0.24.0
