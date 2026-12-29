@@ -25,7 +25,7 @@ The [published collection](https://uncensorcloud.com/goddess-collection/) lists 
 ## What ships in 2.1?
 
 - **The studio checkpoint.** 768,016 bytes, 175,552 trainable parameters, independent left and right histories, six shape controls, immersion and forearm loading. [Weights and domain](studio/) · [Model card](docs/technical.md)
-- **Two runtimes.** Dependency-free JavaScript for streaming inference and PyTorch for batched clips. Each stream can initialize a sustained pose in one evaluation. [JavaScript](web/softmotion.js) · [Python](softmotion/studio.py)
+- **Two runtimes.** Dependency-free JavaScript for streaming inference and PyTorch for batched clips. A JavaScript stream can initialize a sustained pose in one evaluation. [JavaScript](web/softmotion.js) · [Python](softmotion/studio.py)
 - **An adaptive spring example.** Compare a learned field with a transient spring correction and paired contact and garment constraints. The portable [Three.js implementation](web/hybrid.js) uses a generic clothed dress form. The production character, wardrobe, pose library and rig-specific collision system stay in the [studio](https://uncensorcloud.com/goddess-collection/updates/?update=athena-softmotion).
 - **An inspectable benchmark.** Rebuild the synthetic reference, examine all 64 motion and shape combinations, or test the controllers on [your own mesh](RIG.md).
 

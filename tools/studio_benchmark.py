@@ -69,7 +69,7 @@ def main():
             y = models["v2.1"](torch.from_numpy(sample[None])).reshape(len(sample), -1)
             fixture = {"inputs": sample.tolist(), "fields": {
                 i: y[i].tolist() for i in (0, 17, 63, 100, 139, 140, 141, 175, 239)}}
-            (out / "studio-fixture.json").write_text(json.dumps(fixture, separators=(",", ":")) + "\n")
+            (out / "studio-fixture.json").write_text(json.dumps(fixture, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     x = np.pad(inputs("challenge", 1024), ((0, 0), (0, 0), (0, 2)))
     ref = torch.from_numpy(simulate(x)).reshape(len(x), -1, 81, 3)
     scores, output = evaluate(x, models, ref)
@@ -87,8 +87,8 @@ def main():
                 **{label: [round(float(v), 4) for v in value[k, :, 40, axis]]
                    for label, value in series.items()}
             }
-    (out / "studio-benchmark.json").write_text(json.dumps(report, indent=2) + "\n")
-    (out / "studio-traces.json").write_text(json.dumps(traces, separators=(",", ":")) + "\n")
+    (out / "studio-benchmark.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8", newline="\n")
+    (out / "studio-traces.json").write_text(json.dumps(traces, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     print(report["challenge"], report["paired"])
 
 

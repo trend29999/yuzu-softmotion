@@ -15,6 +15,12 @@ const domain=json('studio/studio-domain.json')
 const net=new SoftMotion(buffer,domain)
 
 test('2.1 release checksum, input count and domain',()=>{
+  const config=json('studio/config.json')
+  assert.equal(config.bytes,bytes.length)
+  assert.equal(config.receptive_field_frames,HISTORY)
+  assert.equal(config.input.channels.length,24)
+  assert.deepEqual(config.input.rest, STUDIO_REST)
+  assert.equal(config.sha256,json('reports/studio-benchmark.json').checkpoint_sha256)
   assert.equal(createHash('sha256').update(bytes).digest('hex'),json('reports/studio-benchmark.json').checkpoint_sha256)
   assert.throws(()=>new SoftMotion(buffer))
   assert.throws(()=>new SoftMotion(buffer,{...domain,low:domain.high}))
